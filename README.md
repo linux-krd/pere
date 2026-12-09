@@ -37,6 +37,9 @@
 sudo apt install ./kurdish-poets_1.0.0_amd64.deb
 ```
 
+![](https://github.com/linux-krd/pere/blob/main/ui/001126.png)
+![](https://github.com/linux-krd/pere/blob/main/ui/001136.png.png)
+
 ئەپەکە لە مێنیوی سیستەم بە ناوی **Kurdish Poets** دەبینیت.
 
 ### لابردن
@@ -111,4 +114,4 @@ tools/build_db.py   دروستکردنی poems.db لە زیپەکە
 - **دەقی شیعرەکان و وێنەی شاعیرەکان:** [allekok.ir](https://allekok.ir) — مافی شیعرەکان بۆ خاوەنەکانیانە
 - **فۆنتەکان:** [Sahel](https://github.com/rastikerdar/sahel-font)، [Vazirmatn](https://github.com/rastikerdar/vazirmatn)، [IBM Plex Sans Arabic](https://github.com/IBM/plex) — هەرسێکیان لەژێر مۆڵەتی SIL OFL
 - **ئایکۆنەکان:** نیشانەکراوەکان (bookmark) لە SVG Repo
-.
+-**بە یارمەتی کڵاود، دیپ سیک، فیگ‌کرافت و فتۆکرافت**
