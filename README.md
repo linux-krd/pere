@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="کورد لینوکس (قەزوان)" width="320">
+  <img src="klogo.png" alt="کورد لینوکس (قەزوان)" width="320">
 </p>
 
 
