@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="logo.png" alt="کورد لینوکس (قەزوان)" width="320">
+</p>
+
+
+
+
+
 # شیعرە کوردییەکان — Kurdish Poets
 
 ئەپێکی دێسکتۆپی ئۆفلاین بۆ خوێندنەوەی شیعری شاعیرە کوردەکان، بۆ **دێبیان و ئوبونتو**.
@@ -103,8 +111,4 @@ tools/build_db.py   دروستکردنی poems.db لە زیپەکە
 - **دەقی شیعرەکان و وێنەی شاعیرەکان:** [allekok.ir](https://allekok.ir) — مافی شیعرەکان بۆ خاوەنەکانیانە
 - **فۆنتەکان:** [Sahel](https://github.com/rastikerdar/sahel-font)، [Vazirmatn](https://github.com/rastikerdar/vazirmatn)، [IBM Plex Sans Arabic](https://github.com/IBM/plex) — هەرسێکیان لەژێر مۆڵەتی SIL OFL
 - **ئایکۆنەکان:** نیشانەکراوەکان (bookmark) لە SVG Repo
-
-## مۆڵەت (License)
-
-کۆدی ئەپەکە: _مۆڵەتەکەت لێرە دیاری بکە (بۆ نموونە MIT یان GPL-3.0) و فایلی `LICENSE` زیاد بکە._
-شیعرەکان و وێنەکان مافی خاوەنەکانیانن و ئەم مۆڵەتە ناگرنەوە.
+.
