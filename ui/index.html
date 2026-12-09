@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl" data-theme="blue" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شیعرە کوردییەکان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="back" class="ib" title="گەڕانەوە" hidden>
+    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <h1 id="title">شیعرە کوردییەکان</h1>
+  <span class="sp"></span>
+  <button id="b-search" class="ib" title="گەڕان">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="M20.5 20.5L16.5 16.5"/></svg>
+  </button>
+  <button id="b-marks" class="ib" title="نیشانەکراوەکان"><span class="mk"></span></button>
+  <button id="b-set" class="ib" title="ڕێکخستنەکان">
+    <svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>
+  </button>
+</header>
+
+<main id="view"></main>
+
+
+
+<div id="search" class="overlay" hidden>
+  <div class="panel">
+    <div class="srow">
+      <input id="q" type="search" placeholder="گەڕان لە ناو شیعرەکان…" autocomplete="off">
+      <button id="sclose" class="ib"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="seg" id="sf">
+      <button data-v="poets">ناوی شاعیران</button><button data-v="text">نووسراوەکان</button>
+    </div>
+    <div id="results"></div>
+  </div>
+</div>
+
+<div id="settings" class="overlay" hidden>
+  <div class="panel wide">
+    <button id="setclose" class="ib xbtn" title="داخستن"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="about">
+      <div class="klogo" role="img" aria-label="linux.krd"></div>
+      <div class="site">www.linux.krd</div>
+      <p class="blurb"><span class="hl">ئ</span>ەم ئەپە بەرهەمی کورد لینوکس، بە بنکەدراوەی ماڵپەڕی ئاڵەکۆک دروستکراوە. بە شێوەی سەرچاوە کراوە بۆ سیستەمی کارگێڕی لینوکس و بە بوخچەی دێب (.Deb) لەبەردەستە.</p>
+      <div class="site2">www.allekok.ir</div>
+    </div>
+    <div class="sep"></div>
+    <div class="sgrid">
+      <div class="c-theme"><label>پێست</label>
+        <div class="seg" data-key="theme">
+          <button data-v="gray">خۆڵەمێشی</button><button data-v="blue">شین</button><button data-v="kahi">کاهی</button>
+        </div></div>
+      <div class="c-size"><label>قەبارەی نووسین <b id="sizev"></b></label>
+        <input id="size" type="range" min="14" max="34" step="1"></div>
+      <div class="c-mode"><label>دۆخ</label>
+        <div class="seg" data-key="mode">
+          <button data-v="light">ڕۆژ</button><button data-v="dark">شەو</button><button data-v="auto">خۆکار</button>
+        </div></div>
+      <div class="c-font"><label>فۆنت</label>
+        <div class="seg" data-key="font">
+          <button data-v="sahel">ساحل</button><button data-v="vazir">وەزیر</button><button data-v="plex">IBM Plex</button>
+        </div></div>
+      <div class="c-img"><label>وێنەی شاعیرەکان</label>
+        <button id="dl" class="btn">دابەزاندنی وێنەکان لە allekok.ir</button>
+        <div id="dlst" class="note"></div></div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

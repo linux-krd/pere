@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kurdish Poets",
+  "version": "1.0.0",
+  "identifier": "ir.kurdish.poets",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "شیعرە کوردییەکان", "width": 1180, "height": 780, "minWidth": 720, "minHeight": 520 }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.png"],
+    "resources": ["resources/poems.db"],
+    "category": "Education",
+    "shortDescription": "Kurdish poets and poems",
+    "longDescription": "Offline collection of Kurdish poets and their poems with day/night modes and three themes."
+  }
+}

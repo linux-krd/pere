@@ -1,0 +1,21 @@
+[package]
+name = "kurdish-poets"
+version = "1.0.0"
+description = "شیعرە کوردییەکان - Kurdish Poems"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.31", features = ["bundled"] }
+ureq = "2"
+base64 = "0.22"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
