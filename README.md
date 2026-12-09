@@ -27,6 +27,10 @@
 - وێنەی شاعیرەکان لە `allekok.ir` دادەبەزێت (یەکجار، دواتر ئۆفلاین)
 - شیعرەکان لەناو خودی ئەپەکەن؛ ئینتەرنێت پێویست نییە (تەنها بۆ وێنەکان)
 
+  
+![](https://github.com/linux-krd/pere/blob/main/ui/001126.png)
+![](https://github.com/linux-krd/pere/blob/main/ui/001136.png.png)
+
 ## دامەزراندن (نصب)
 
 ١. فایلی `.deb` لە بەشی **[Releases](../../releases)** دابەزێنە.
@@ -37,8 +41,6 @@
 sudo apt install ./kurdish-poets_1.0.0_amd64.deb
 ```
 
-![](https://github.com/linux-krd/pere/blob/main/ui/001126.png)
-![](https://github.com/linux-krd/pere/blob/main/ui/001136.png.png)
 
 ئەپەکە لە مێنیوی سیستەم بە ناوی **Kurdish Poets** دەبینیت.
 
