@@ -116,4 +116,4 @@ tools/build_db.py   دروستکردنی poems.db لە زیپەکە
 - **دەقی شیعرەکان و وێنەی شاعیرەکان:** [allekok.ir](https://allekok.ir) — مافی شیعرەکان بۆ خاوەنەکانیانە
 - **فۆنتەکان:** [Sahel](https://github.com/rastikerdar/sahel-font)، [Vazirmatn](https://github.com/rastikerdar/vazirmatn)، [IBM Plex Sans Arabic](https://github.com/IBM/plex) — هەرسێکیان لەژێر مۆڵەتی SIL OFL
 - **ئایکۆنەکان:** نیشانەکراوەکان (bookmark) لە SVG Repo
--**بە یارمەتی کڵاود، دیپ سیک، فیگ‌کرافت و فتۆکرافت**
+- **بە یارمەتی کڵاود، دیپ سیک، فیگ‌کرافت و فتۆکرافت**
